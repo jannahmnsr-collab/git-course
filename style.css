@@ -4,5 +4,11 @@ body * {
 
 nav > a {
     padding: 5px 10px;
-    background-color: violet;
+    background-color: #faffd0;
+}
+
+nav > a:hover {
+    background-color: #ffd0d0;
+    color: #fff
+    ;
 }
